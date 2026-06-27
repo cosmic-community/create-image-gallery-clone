@@ -27,7 +27,7 @@ export default function RootLayout({
         />
         <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌌</text></svg>" />
         <script src="/dashboard-console-capture.js" />
-              <script defer src="https://insights.cosmicinsights.dev/script.js" data-project="6a32e480cb5ebdc3473308bb"></script>
+        <script defer src="https://insights.cosmicinsights.dev/script.js" data-project="6a3f1b753086531a9e5732f0"></script>
       </head>
       <body className="font-sans antialiased">
         <Header />
